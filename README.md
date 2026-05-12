@@ -67,6 +67,12 @@ Per altri contenuti divulgativi su Bitcoin, criptovalute, cybersecurity, AI e We
 
 https://www.molinacrypto.eu/
 
+## Risorse collegate
+
+- Sito principale: https://www.molinacrypto.eu/
+- Archivio approfondimenti: https://www.molinacrypto.eu/archivio.html
+- Glossario Crypto, Web3 e Cybersecurity: https://github.com/molpaolo3/glossario-crypto-web3-cybersecurity-it
+
 ## Nota
 
 Questa checklist ha finalità informative e divulgative. Non costituisce consulenza finanziaria, legale o informatica professionale.
